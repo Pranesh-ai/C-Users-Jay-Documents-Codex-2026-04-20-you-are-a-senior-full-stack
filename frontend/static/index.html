@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreateXcapes AI Travel MVP</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <div class="brand-card">
+          <p class="eyebrow">GreateXcapes Travel OS</p>
+          <h1>Private guided travel, assembled from trusted supply.</h1>
+          <p class="lede">
+            MVP for a curated itinerary platform powered by 15,000+ guided experiences and major
+            on-ground supplier partnerships.
+          </p>
+          <ul class="stat-list">
+            <li><strong>15,000+</strong> curated guided experiences</li>
+            <li><strong>Global</strong> vetted supplier network</li>
+            <li><strong>Advisor-led</strong> distribution model</li>
+          </ul>
+        </div>
+
+        <form id="planner-form" class="planner-card">
+          <div class="field">
+            <label for="destination">Destination</label>
+            <select id="destination" name="destination">
+              <option value="kyoto">Kyoto</option>
+              <option value="cape-town">Cape Town</option>
+              <option value="marrakech">Marrakech</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="tripDurationDays">Trip duration</label>
+            <input id="tripDurationDays" name="tripDurationDays" type="number" min="1" max="10" value="3" />
+          </div>
+
+          <div class="field">
+            <label for="budget">Budget</label>
+            <select id="budget" name="budget">
+              <option value="mid">Mid-range</option>
+              <option value="premium" selected>Premium</option>
+              <option value="luxury">Luxury</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="travelStyle">Travel style</label>
+            <select id="travelStyle" name="travelStyle">
+              <option value="wellness" selected>Wellness</option>
+              <option value="luxury">Luxury</option>
+              <option value="adventure">Adventure</option>
+              <option value="food">Food</option>
+              <option value="romance">Romance</option>
+              <option value="culture">Culture</option>
+            </select>
+          </div>
+
+          <button type="submit" class="primary-button">Build Itinerary</button>
+          <p class="helper-text">The AI engine only uses vetted inventory records from the catalog.</p>
+        </form>
+
+        <section class="advisor-card">
+          <p class="eyebrow">Advisor Flow</p>
+          <h2>Designed for your partner program</h2>
+          <p>
+            This MVP is framed for both travelers and advisors: intake, curation, expert assembly,
+            and future commission workflows.
+          </p>
+        </section>
+      </aside>
+
+      <main class="main-panel">
+        <section class="hero-panel">
+          <div>
+            <p class="eyebrow">Traveler + Advisor Workspace</p>
+            <h2>AI-assisted itinerary building without hallucinated inventory</h2>
+            <p>
+              The engine ranks curated experiences, groups nearby options, and builds editable
+              day-by-day plans from actual supplier-backed records.
+            </p>
+          </div>
+          <div class="pill-row">
+            <span>Map-linked itinerary</span>
+            <span>Curated database</span>
+            <span>Supplier-backed</span>
+          </div>
+        </section>
+
+        <section class="content-grid">
+          <section class="panel" id="inventory-panel">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Inventory Explorer</p>
+                <h3>Curated experience pool</h3>
+              </div>
+              <span class="badge" id="inventory-count">0 records</span>
+            </div>
+            <div id="inventory-list" class="inventory-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Map Layer</p>
+                <h3>Route-aware geography</h3>
+              </div>
+              <span class="badge">Cluster-ready</span>
+            </div>
+            <div id="map-board" class="map-board"></div>
+          </section>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Generated Itinerary</p>
+              <h3 id="itinerary-title">Waiting for trip brief</h3>
+            </div>
+            <span class="badge" id="destination-badge">No destination selected</span>
+          </div>
+          <div id="guardrails" class="guardrails"></div>
+          <div id="itinerary-board" class="itinerary-board"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
