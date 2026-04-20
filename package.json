@@ -1,0 +1,12 @@
+{
+  "name": "greatexcapes-travel-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runnable MVP for an AI-assisted private guided travel platform.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node backend/src/server.js"
+  }
+}

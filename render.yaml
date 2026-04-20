@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: greatexcapes-travel-mvp
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node backend/src/server.js
+    autoDeploy: true
